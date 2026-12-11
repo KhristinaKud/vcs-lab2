@@ -1,0 +1,3 @@
+[submodule "libs/math-utils"]
+	path = libs/math-utils
+	url = https://github.com/KhristinaKud/math-utils.git
